@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30",
+  "fetchedAt": "2026-12-01",
   "reservoirs": [
     {
       "codEst": "E01",
@@ -11,7 +11,7 @@
       "lat": 38.1744,
       "lng": -2.7959,
       "fillPercent": 71.9,
-      "storedHm3": 363.75,
+      "storedHm3": 363.8,
       "capacityHm3": 505.7,
       "mean5yr": 25.6,
       "mean10yr": 33.7
@@ -25,11 +25,11 @@
       "basin": "GUADALQUIVIR",
       "lat": 38.0435,
       "lng": -2.9522,
-      "fillPercent": 40.3,
-      "storedHm3": 2.57,
+      "fillPercent": 40.2,
+      "storedHm3": 2.56,
       "capacityHm3": 6.4,
       "mean5yr": 50.4,
-      "mean10yr": 55
+      "mean10yr": 55.1
     },
     {
       "codEst": "E03",
@@ -41,7 +41,7 @@
       "lat": 37.8581,
       "lng": -2.6502,
       "fillPercent": 16.9,
-      "storedHm3": 19.76,
+      "storedHm3": 19.75,
       "capacityHm3": 117,
       "mean5yr": 9,
       "mean10yr": 10.5
@@ -59,7 +59,7 @@
       "storedHm3": 28.38,
       "capacityHm3": 31.3,
       "mean5yr": 43,
-      "mean10yr": 61.7
+      "mean10yr": 61.6
     },
     {
       "codEst": "E05",
@@ -71,7 +71,7 @@
       "lat": 37.7622,
       "lng": -2.9031,
       "fillPercent": 38.9,
-      "storedHm3": 20.98,
+      "storedHm3": 20.96,
       "capacityHm3": 53.9,
       "mean5yr": 19.6,
       "mean10yr": 24.9
@@ -86,7 +86,7 @@
       "lat": 37.56,
       "lng": -2.9542,
       "fillPercent": 57.5,
-      "storedHm3": 328.31,
+      "storedHm3": 328.23,
       "capacityHm3": 571,
       "mean5yr": 24.1,
       "mean10yr": 31.6
@@ -101,7 +101,7 @@
       "lat": 37.313,
       "lng": -3.2535,
       "fillPercent": 44.3,
-      "storedHm3": 25.69,
+      "storedHm3": 25.7,
       "capacityHm3": 58,
       "mean5yr": 15.5,
       "mean10yr": 28.2
@@ -115,11 +115,11 @@
       "basin": "GUADALQUIVIR",
       "lat": 38.4079,
       "lng": -3.0392,
-      "fillPercent": 66.7,
-      "storedHm3": 2.76,
+      "fillPercent": 66.4,
+      "storedHm3": 2.75,
       "capacityHm3": 4.1,
-      "mean5yr": 65,
-      "mean10yr": 64.6
+      "mean5yr": 64.9,
+      "mean10yr": 64.5
     },
     {
       "codEst": "E13",
@@ -146,7 +146,7 @@
       "lat": 38.1797,
       "lng": -3.5701,
       "fillPercent": 71,
-      "storedHm3": 175.54,
+      "storedHm3": 175.51,
       "capacityHm3": 247.1,
       "mean5yr": 29.3,
       "mean10yr": 33.7
@@ -160,10 +160,10 @@
       "basin": "GUADALQUIVIR",
       "lat": 38.3636,
       "lng": -2.914,
-      "fillPercent": 73,
-      "storedHm3": 251.79,
+      "fillPercent": 72.9,
+      "storedHm3": 251.51,
       "capacityHm3": 344.8,
-      "mean5yr": 24.9,
+      "mean5yr": 24.8,
       "mean10yr": 31.5
     },
     {
@@ -176,7 +176,7 @@
       "lat": 38.0917,
       "lng": -3.5124,
       "fillPercent": 71.9,
-      "storedHm3": 353.14,
+      "storedHm3": 353.34,
       "capacityHm3": 491.1,
       "mean5yr": 18.5,
       "mean10yr": 23.3
@@ -190,11 +190,11 @@
       "basin": "GUADALQUIVIR",
       "lat": 37.6328,
       "lng": -3.7289,
-      "fillPercent": 75.8,
-      "storedHm3": 25.29,
+      "fillPercent": 75.7,
+      "storedHm3": 25.26,
       "capacityHm3": 33.4,
       "mean5yr": 27,
-      "mean10yr": 34.2
+      "mean10yr": 34.1
     },
     {
       "codEst": "E19",
@@ -206,7 +206,7 @@
       "lat": 38.1607,
       "lng": -3.8054,
       "fillPercent": 56.6,
-      "storedHm3": 79.3,
+      "storedHm3": 79.26,
       "capacityHm3": 140.1,
       "mean5yr": 32.6,
       "mean10yr": 36.5
@@ -221,9 +221,9 @@
       "lat": 38.2248,
       "lng": -3.9741,
       "fillPercent": 55.9,
-      "storedHm3": 181.7,
+      "storedHm3": 181.75,
       "capacityHm3": 325.1,
-      "mean5yr": 23.4,
+      "mean5yr": 23.5,
       "mean10yr": 28.2
     },
     {
@@ -236,7 +236,7 @@
       "lat": 38.0664,
       "lng": -4.2495,
       "fillPercent": 75.8,
-      "storedHm3": 173.37,
+      "storedHm3": 173.36,
       "capacityHm3": 228.7,
       "mean5yr": 29.5,
       "mean10yr": 30.4
@@ -250,11 +250,11 @@
       "basin": "GUADALQUIVIR",
       "lat": 38.0917,
       "lng": -4.3391,
-      "fillPercent": 56.8,
-      "storedHm3": 11.64,
+      "fillPercent": 56.7,
+      "storedHm3": 11.62,
       "capacityHm3": 20.5,
-      "mean5yr": 35,
-      "mean10yr": 48.1
+      "mean5yr": 34.9,
+      "mean10yr": 48
     },
     {
       "codEst": "E28",
@@ -266,10 +266,10 @@
       "lat": 38.0216,
       "lng": -4.4424,
       "fillPercent": 68.9,
-      "storedHm3": 115.06,
+      "storedHm3": 115.04,
       "capacityHm3": 167,
-      "mean5yr": 21.3,
-      "mean10yr": 24.7
+      "mean5yr": 21.4,
+      "mean10yr": 24.8
     },
     {
       "codEst": "E29",
@@ -280,10 +280,10 @@
       "basin": "GUADALQUIVIR",
       "lat": 38.042,
       "lng": -4.6732,
-      "fillPercent": 60.1,
-      "storedHm3": 87.24,
+      "fillPercent": 60,
+      "storedHm3": 87.14,
       "capacityHm3": 145.2,
-      "mean5yr": 55.1,
+      "mean5yr": 55.2,
       "mean10yr": 55.4
     },
     {
@@ -296,9 +296,9 @@
       "lat": 37.9557,
       "lng": -4.6269,
       "fillPercent": 62.5,
-      "storedHm3": 100.05,
+      "storedHm3": 100.07,
       "capacityHm3": 160.1,
-      "mean5yr": 36.8,
+      "mean5yr": 36.9,
       "mean10yr": 36.1
     },
     {
@@ -310,8 +310,8 @@
       "basin": "GUADALQUIVIR",
       "lat": 37.6391,
       "lng": -4.0117,
-      "fillPercent": 46.8,
-      "storedHm3": 7.92,
+      "fillPercent": 46.7,
+      "storedHm3": 7.91,
       "capacityHm3": 16.9,
       "mean5yr": 35.7,
       "mean10yr": 39.4
@@ -325,11 +325,11 @@
       "basin": "GUADALQUIVIR",
       "lat": 37.6387,
       "lng": -4.2265,
-      "fillPercent": 75.6,
-      "storedHm3": 109.79,
+      "fillPercent": 75.7,
+      "storedHm3": 109.87,
       "capacityHm3": 145.2,
-      "mean5yr": 13.6,
-      "mean10yr": 23.5
+      "mean5yr": 13.7,
+      "mean10yr": 23.6
     },
     {
       "codEst": "E33",
@@ -340,11 +340,11 @@
       "basin": "GUADALQUIVIR",
       "lat": 38.258,
       "lng": -5.2229,
-      "fillPercent": 70,
-      "storedHm3": 27.63,
+      "fillPercent": 69.9,
+      "storedHm3": 27.6,
       "capacityHm3": 39.5,
       "mean5yr": 36.6,
-      "mean10yr": 43.6
+      "mean10yr": 43.5
     },
     {
       "codEst": "E34",
@@ -356,10 +356,10 @@
       "lat": 38.0861,
       "lng": -4.9254,
       "fillPercent": 71.4,
-      "storedHm3": 200.74,
+      "storedHm3": 200.7,
       "capacityHm3": 281.3,
       "mean5yr": 30,
-      "mean10yr": 33.6
+      "mean10yr": 33.5
     },
     {
       "codEst": "E35",
@@ -370,11 +370,11 @@
       "basin": "GUADALQUIVIR",
       "lat": 38.0206,
       "lng": -4.7991,
-      "fillPercent": 58.5,
-      "storedHm3": 0.96,
+      "fillPercent": 57.9,
+      "storedHm3": 0.95,
       "capacityHm3": 1.6,
-      "mean5yr": 69.3,
-      "mean10yr": 69.9
+      "mean5yr": 69.6,
+      "mean10yr": 70.1
     },
     {
       "codEst": "E36",
@@ -386,7 +386,7 @@
       "lat": 37.8267,
       "lng": -5.0441,
       "fillPercent": 77.5,
-      "storedHm3": 638,
+      "storedHm3": 638.22,
       "capacityHm3": 823.4,
       "mean5yr": 18.2,
       "mean10yr": 23.3
@@ -401,10 +401,10 @@
       "lat": 37.9018,
       "lng": -5.2107,
       "fillPercent": 76.5,
-      "storedHm3": 250.87,
+      "storedHm3": 250.84,
       "capacityHm3": 328,
-      "mean5yr": 38.5,
-      "mean10yr": 42.8
+      "mean5yr": 38.4,
+      "mean10yr": 42.7
     },
     {
       "codEst": "E39",
@@ -418,7 +418,7 @@
       "fillPercent": 76.2,
       "storedHm3": 46.56,
       "capacityHm3": 61.1,
-      "mean5yr": 44.6,
+      "mean5yr": 44.5,
       "mean10yr": 48.3
     },
     {
@@ -430,10 +430,10 @@
       "basin": "GUADALQUIVIR",
       "lat": 37.1593,
       "lng": -3.4796,
-      "fillPercent": 81.2,
-      "storedHm3": 56.08,
+      "fillPercent": 81.1,
+      "storedHm3": 56.06,
       "capacityHm3": 69.1,
-      "mean5yr": 52.5,
+      "mean5yr": 52.4,
       "mean10yr": 54.5
     },
     {
@@ -448,8 +448,8 @@
       "fillPercent": 3.5,
       "storedHm3": 0.47,
       "capacityHm3": 13.5,
-      "mean5yr": 53.2,
-      "mean10yr": 54.9
+      "mean5yr": 53.3,
+      "mean10yr": 55
     },
     {
       "codEst": "E44",
@@ -475,11 +475,11 @@
       "basin": "GUADALQUIVIR",
       "lat": 37.2748,
       "lng": -3.6832,
-      "fillPercent": 63,
-      "storedHm3": 8.53,
+      "fillPercent": 63.1,
+      "storedHm3": 8.54,
       "capacityHm3": 13.5,
-      "mean5yr": 39.1,
-      "mean10yr": 45.4
+      "mean5yr": 39.2,
+      "mean10yr": 45.5
     },
     {
       "codEst": "E46",
@@ -490,8 +490,8 @@
       "basin": "GUADALQUIVIR",
       "lat": 36.9961,
       "lng": -3.8934,
-      "fillPercent": 68,
-      "storedHm3": 61.93,
+      "fillPercent": 68.1,
+      "storedHm3": 61.97,
       "capacityHm3": 91,
       "mean5yr": 20.9,
       "mean10yr": 32.3
@@ -505,11 +505,11 @@
       "basin": "GUADALQUIVIR",
       "lat": 37.2762,
       "lng": -4.3871,
-      "fillPercent": 76.2,
-      "storedHm3": 701.24,
+      "fillPercent": 76.3,
+      "storedHm3": 701.76,
       "capacityHm3": 920.2,
-      "mean5yr": 18.6,
-      "mean10yr": 27.5
+      "mean5yr": 18.7,
+      "mean10yr": 27.6
     },
     {
       "codEst": "E54",
@@ -521,7 +521,7 @@
       "lat": 37.748,
       "lng": -5.4847,
       "fillPercent": 60.7,
-      "storedHm3": 61.3,
+      "storedHm3": 61.24,
       "capacityHm3": 100.9,
       "mean5yr": 38.5,
       "mean10yr": 38.1
@@ -536,10 +536,10 @@
       "lat": 37.1297,
       "lng": -5.2434,
       "fillPercent": 59,
-      "storedHm3": 37.21,
+      "storedHm3": 37.2,
       "capacityHm3": 63.1,
       "mean5yr": 7.5,
-      "mean10yr": 16.9
+      "mean10yr": 17
     },
     {
       "codEst": "E56",
@@ -551,10 +551,10 @@
       "lat": 37.7697,
       "lng": -5.6853,
       "fillPercent": 69.3,
-      "storedHm3": 93.32,
+      "storedHm3": 93.29,
       "capacityHm3": 134.6,
-      "mean5yr": 53.9,
-      "mean10yr": 58.9
+      "mean5yr": 54,
+      "mean10yr": 59
     },
     {
       "codEst": "E57",
@@ -566,10 +566,10 @@
       "lat": 37.9841,
       "lng": -5.9542,
       "fillPercent": 80.8,
-      "storedHm3": 173.32,
+      "storedHm3": 173.33,
       "capacityHm3": 214.6,
-      "mean5yr": 45.4,
-      "mean10yr": 50.7
+      "mean5yr": 45.5,
+      "mean10yr": 50.8
     },
     {
       "codEst": "E58",
@@ -580,11 +580,11 @@
       "basin": "GUADALQUIVIR",
       "lat": 37.7229,
       "lng": -5.8827,
-      "fillPercent": 82.9,
-      "storedHm3": 153.79,
+      "fillPercent": 82.8,
+      "storedHm3": 153.59,
       "capacityHm3": 185.6,
       "mean5yr": 73.6,
-      "mean10yr": 78.2
+      "mean10yr": 78.3
     },
     {
       "codEst": "E61",
@@ -598,8 +598,8 @@
       "fillPercent": 86.8,
       "storedHm3": 111.71,
       "capacityHm3": 128.7,
-      "mean5yr": 35.6,
-      "mean10yr": 47.5
+      "mean5yr": 36.1,
+      "mean10yr": 47.7
     },
     {
       "codEst": "E62",
@@ -611,9 +611,9 @@
       "lat": 37.7979,
       "lng": -6.2789,
       "fillPercent": 76.6,
-      "storedHm3": 134.26,
+      "storedHm3": 134.23,
       "capacityHm3": 175.3,
-      "mean5yr": 39.9,
+      "mean5yr": 40,
       "mean10yr": 53.6
     },
     {
@@ -626,10 +626,10 @@
       "lat": 37.6649,
       "lng": -6.1857,
       "fillPercent": 54.6,
-      "storedHm3": 29.76,
+      "storedHm3": 29.78,
       "capacityHm3": 54.6,
-      "mean5yr": 70.6,
-      "mean10yr": 72.9
+      "mean5yr": 70.7,
+      "mean10yr": 73.1
     },
     {
       "codEst": "E64",
@@ -641,7 +641,7 @@
       "lat": 37.7178,
       "lng": -6.0882,
       "fillPercent": 48.4,
-      "storedHm3": 28.43,
+      "storedHm3": 28.42,
       "capacityHm3": 58.8,
       "mean5yr": 45,
       "mean10yr": 38.6
@@ -655,11 +655,11 @@
       "basin": "GUADALQUIVIR",
       "lat": 37.5653,
       "lng": -6.0503,
-      "fillPercent": 69.1,
-      "storedHm3": 24.22,
+      "fillPercent": 68.9,
+      "storedHm3": 24.15,
       "capacityHm3": 35,
       "mean5yr": 75.1,
-      "mean10yr": 77.8
+      "mean10yr": 77.7
     },
     {
       "codEst": "E67",
@@ -670,11 +670,11 @@
       "basin": "GUADALQUIVIR",
       "lat": 37.5322,
       "lng": -6.2838,
-      "fillPercent": 86.7,
-      "storedHm3": 17.64,
+      "fillPercent": 85.5,
+      "storedHm3": 17.39,
       "capacityHm3": 20.3,
-      "mean5yr": 52.2,
-      "mean10yr": 52.5
+      "mean5yr": 51.7,
+      "mean10yr": 52.3
     },
     {
       "codEst": "E68",
@@ -686,10 +686,10 @@
       "lat": 37.0428,
       "lng": -5.7582,
       "fillPercent": 15.1,
-      "storedHm3": 7.29,
+      "storedHm3": 7.27,
       "capacityHm3": 48.2,
       "mean5yr": 22.8,
-      "mean10yr": 22.2
+      "mean10yr": 22.3
     },
     {
       "codEst": "E69",
@@ -719,7 +719,7 @@
       "storedHm3": 131.63,
       "capacityHm3": 200.2,
       "mean5yr": 27.3,
-      "mean10yr": 30.8
+      "mean10yr": 31
     },
     {
       "codEst": "E71",
@@ -730,10 +730,10 @@
       "basin": "GUADALETE - BARBATE",
       "lat": 36.7513,
       "lng": -5.7955,
-      "fillPercent": 92.3,
-      "storedHm3": 13.47,
+      "fillPercent": 92.1,
+      "storedHm3": 13.44,
       "capacityHm3": 14.6,
-      "mean5yr": 88.4,
+      "mean5yr": 88.5,
       "mean10yr": 89.6
     },
     {
@@ -745,8 +745,8 @@
       "basin": "GUADALETE - BARBATE",
       "lat": 36.6613,
       "lng": -5.5618,
-      "fillPercent": 59.4,
-      "storedHm3": 80.31,
+      "fillPercent": 59.3,
+      "storedHm3": 80.24,
       "capacityHm3": 135.3,
       "mean5yr": 48.8,
       "mean10yr": 48.8
@@ -761,9 +761,9 @@
       "lat": 36.6684,
       "lng": -5.7867,
       "fillPercent": 84.5,
-      "storedHm3": 676.58,
+      "storedHm3": 676.46,
       "capacityHm3": 800.3,
-      "mean5yr": 28.1,
+      "mean5yr": 28.2,
       "mean10yr": 38.9
     },
     {
@@ -794,7 +794,7 @@
       "storedHm3": 33.13,
       "capacityHm3": 44.8,
       "mean5yr": 19.2,
-      "mean10yr": 32.2
+      "mean10yr": 32.3
     },
     {
       "codEst": "E77",
@@ -805,8 +805,8 @@
       "basin": "GUADALETE - BARBATE",
       "lat": 36.1538,
       "lng": -5.6499,
-      "fillPercent": 47.8,
-      "storedHm3": 2.77,
+      "fillPercent": 47.6,
+      "storedHm3": 2.76,
       "capacityHm3": 5.8,
       "mean5yr": 49.5,
       "mean10yr": 47.6
@@ -820,8 +820,8 @@
       "basin": "MEDITERRÁNEO",
       "lat": 36.2324,
       "lng": -5.5439,
-      "fillPercent": 57.6,
-      "storedHm3": 45.63,
+      "fillPercent": 57.5,
+      "storedHm3": 45.56,
       "capacityHm3": 79.2,
       "mean5yr": 31.9,
       "mean10yr": 37.1
@@ -836,7 +836,7 @@
       "lat": 36.3077,
       "lng": -5.4625,
       "fillPercent": 78.3,
-      "storedHm3": 65.16,
+      "storedHm3": 65.12,
       "capacityHm3": 83.2,
       "mean5yr": 41.3,
       "mean10yr": 44.4
@@ -850,10 +850,10 @@
       "basin": "MEDITERRÁNEO",
       "lat": 36.5354,
       "lng": -4.9608,
-      "fillPercent": 45.8,
-      "storedHm3": 26.35,
+      "fillPercent": 45.7,
+      "storedHm3": 26.3,
       "capacityHm3": 57.5,
-      "mean5yr": 49.1,
+      "mean5yr": 49,
       "mean10yr": 54
     },
     {
@@ -869,7 +869,7 @@
       "storedHm3": 6.93,
       "capacityHm3": 21.7,
       "mean5yr": 45.9,
-      "mean10yr": 48.2
+      "mean10yr": 47.8
     },
     {
       "codEst": "S20",
@@ -880,10 +880,10 @@
       "basin": "MEDITERRÁNEO",
       "lat": 36.7594,
       "lng": -4.4315,
-      "fillPercent": 95.3,
-      "storedHm3": 13.34,
+      "fillPercent": 95.2,
+      "storedHm3": 13.33,
       "capacityHm3": 14,
-      "mean5yr": 44.6,
+      "mean5yr": 44.5,
       "mean10yr": 45.8
     },
     {
@@ -910,11 +910,11 @@
       "basin": "MEDITERRÁNEO",
       "lat": 36.9414,
       "lng": -4.7977,
-      "fillPercent": 82.1,
-      "storedHm3": 103.14,
+      "fillPercent": 81.9,
+      "storedHm3": 102.95,
       "capacityHm3": 125.7,
       "mean5yr": 25.7,
-      "mean10yr": 43.6
+      "mean10yr": 43.7
     },
     {
       "codEst": "S31",
@@ -925,11 +925,11 @@
       "basin": "MEDITERRÁNEO",
       "lat": 36.9336,
       "lng": -4.8036,
-      "fillPercent": 56.8,
-      "storedHm3": 37.76,
+      "fillPercent": 56.7,
+      "storedHm3": 37.68,
       "capacityHm3": 66.5,
       "mean5yr": 30.8,
-      "mean10yr": 41.5
+      "mean10yr": 41.6
     },
     {
       "codEst": "S37",
@@ -941,7 +941,7 @@
       "lat": 36.86,
       "lng": -4.1621,
       "fillPercent": 82.7,
-      "storedHm3": 136.01,
+      "storedHm3": 135.92,
       "capacityHm3": 164.4,
       "mean5yr": 19.8,
       "mean10yr": 25.7
@@ -971,7 +971,7 @@
       "lat": 36.8758,
       "lng": -3.0268,
       "fillPercent": 15.1,
-      "storedHm3": 9.5,
+      "storedHm3": 9.48,
       "capacityHm3": 62.9,
       "mean5yr": 9.6,
       "mean10yr": 10.6
@@ -985,8 +985,8 @@
       "basin": "MEDITERRÁNEO",
       "lat": 36.9153,
       "lng": -3.5401,
-      "fillPercent": 65,
-      "storedHm3": 34.37,
+      "fillPercent": 64.9,
+      "storedHm3": 34.32,
       "capacityHm3": 52.9,
       "mean5yr": 67.1,
       "mean10yr": 66
@@ -1001,7 +1001,7 @@
       "lat": 37.3278,
       "lng": -1.8972,
       "fillPercent": 8.9,
-      "storedHm3": 14.05,
+      "storedHm3": 14.06,
       "capacityHm3": 157.9,
       "mean5yr": 10.9,
       "mean10yr": 9.8
@@ -1015,11 +1015,11 @@
       "basin": "TINTO - ODIEL - PIEDRAS",
       "lat": 37.5585,
       "lng": -7.5209,
-      "fillPercent": 57.7,
-      "storedHm3": 187.9,
+      "fillPercent": 57.4,
+      "storedHm3": 187.11,
       "capacityHm3": 325.7,
       "mean5yr": 45.4,
-      "mean10yr": 46.3
+      "mean10yr": 46.6
     },
     {
       "codEst": "T03",
@@ -1030,11 +1030,11 @@
       "basin": "TINTO - ODIEL - PIEDRAS",
       "lat": 37.3667,
       "lng": -7.2663,
-      "fillPercent": 38.9,
-      "storedHm3": 23.14,
+      "fillPercent": 39,
+      "storedHm3": 23.21,
       "capacityHm3": 59.5,
-      "mean5yr": 57.5,
-      "mean10yr": 60.8
+      "mean5yr": 57.8,
+      "mean10yr": 60.9
     },
     {
       "codEst": "T04",
@@ -1045,11 +1045,11 @@
       "basin": "TINTO - ODIEL - PIEDRAS",
       "lat": 37.3139,
       "lng": -7.204,
-      "fillPercent": 28.4,
-      "storedHm3": 3.41,
+      "fillPercent": 28.5,
+      "storedHm3": 3.42,
       "capacityHm3": 12,
-      "mean5yr": 53.8,
-      "mean10yr": 60.1
+      "mean5yr": 54,
+      "mean10yr": 60.7
     },
     {
       "codEst": "T05",
@@ -1060,11 +1060,11 @@
       "basin": "TINTO - ODIEL - PIEDRAS",
       "lat": 37.4491,
       "lng": -6.5727,
-      "fillPercent": 69.8,
-      "storedHm3": 12.56,
+      "fillPercent": 69.6,
+      "storedHm3": 12.52,
       "capacityHm3": 18,
-      "mean5yr": 42.5,
-      "mean10yr": 42.8
+      "mean5yr": 43.3,
+      "mean10yr": 43.2
     },
     {
       "codEst": "T06",
@@ -1075,11 +1075,11 @@
       "basin": "TINTO - ODIEL - PIEDRAS",
       "lat": 37.6673,
       "lng": -6.5093,
-      "fillPercent": 61,
-      "storedHm3": 26.01,
+      "fillPercent": 60.9,
+      "storedHm3": 25.98,
       "capacityHm3": 42.7,
-      "mean5yr": 63.8,
-      "mean10yr": 67.8
+      "mean5yr": 64.3,
+      "mean10yr": 68
     },
     {
       "codEst": "T07",
@@ -1091,7 +1091,7 @@
       "lat": 37.6204,
       "lng": -7.3954,
       "fillPercent": 84.9,
-      "storedHm3": 538.73,
+      "storedHm3": 538.6,
       "capacityHm3": 634.4,
       "mean5yr": 39.8,
       "mean10yr": 52.7
